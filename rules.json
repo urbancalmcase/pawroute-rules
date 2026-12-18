@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 2026121702,
- "generatedAt": "2026-12-17",
+ "revision": 2026121802,
+ "generatedAt": "2026-12-18",
  "disclaimer": "Always confirm requirements with your vet and the official authority before travel.",
  "fullySupportedSpecies": [
   "dog",
@@ -2499,7 +2499,7 @@
     "url": "https://www.pettravel.gov.ie/pets/dogscatsferrets/europe/?country=European%20Union"
    },
    "verified": true,
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-18",
    "passportSection": "Marking of animal",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -2535,7 +2535,7 @@
     "url": "https://www.pettravel.gov.ie/pets/dogscatsferrets/europe/?country=European%20Union"
    },
    "verified": true,
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-18",
    "passportSection": "Vaccination against rabies",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -2568,7 +2568,7 @@
     "url": "https://www.pettravel.gov.ie/pets/dogscatsferrets/europe/?country=European%20Union"
    },
    "verified": true,
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -2608,7 +2608,7 @@
     "url": "https://www.pettravel.gov.ie/pets/dogscatsferrets/europe/?country=European%20Union"
    },
    "verified": true,
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "hours",
     "earliest": -120,
@@ -2661,7 +2661,7 @@
     "url": "https://www.pettravel.gov.ie/pets/dogscatsferrets/other/?country=Other%20Countries"
    },
    "verified": true,
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-18",
    "passportSection": "Rabies antibody titration test",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -2695,7 +2695,7 @@
     "url": "https://www.pettravel.gov.ie/pets/dogscatsferrets/outsideeu/?country=Great%20Britain"
    },
    "verified": true,
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -2728,7 +2728,7 @@
     "url": "https://www.pettravel.gov.ie/"
    },
    "verified": true,
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -2760,7 +2760,7 @@
     "url": "https://www.pettravel.gov.ie/pets/dogscatsferrets/europe/?country=European%20Union"
    },
    "verified": false,
-   "lastChecked": "2026-12-15",
+   "lastChecked": "2026-12-18",
    "verificationNote": "Read in browser 2026-12-05: the cited DAFM page says travelling with more than 5 pets falls under the unaccompanied or commercial movement rules, 'the exception is if you are travelling for a show/competition', but does not state 'with written confirmation'. Human look: cite the page that says it or drop those words.",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -2790,7 +2790,7 @@
     "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/ban-on-xl-bully-dogs/"
    },
    "verified": false,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "breeds": [
     "xl-bully"
    ],
@@ -2826,7 +2826,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/travelling-pet-within-eu_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "passportSection": "Marking of animal",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -2863,7 +2863,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/travelling-pet-within-eu_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "passportSection": "Vaccination against rabies",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -2896,7 +2896,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/travelling-pet-within-eu_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -2929,7 +2929,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/travelling-pet-within-eu_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -2970,7 +2970,7 @@
     "url": "https://food.ec.europa.eu/animals/movement-pets_en"
    },
    "verified": false,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "hours",
     "earliest": -120,
@@ -3008,7 +3008,7 @@
     "url": "https://www.gov.uk/bring-pet-to-uk/microchip"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "passportSection": "Marking of animal",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -3046,7 +3046,7 @@
     "url": "https://www.gov.uk/bring-pet-to-great-britain/rabies-vaccination-and-boosters"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "passportSection": "Vaccination against rabies",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -3078,7 +3078,7 @@
     "url": "https://www.gov.uk/bring-pet-to-great-britain/which-pet-travel-document"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -3119,7 +3119,7 @@
     "url": "https://www.gov.uk/bring-pet-to-uk/tapeworm-treatment-dogs"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "hours",
     "earliest": -120,
@@ -3154,7 +3154,7 @@
     "url": "https://www.gov.uk/control-dog-public/banned-dogs"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "breeds": [
     "pit-bull-terrier",
     "japanese-tosa",
@@ -3193,7 +3193,7 @@
     "url": "https://www.gov.uk/bring-pet-to-great-britain"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -3228,7 +3228,7 @@
     "url": "https://www.gov.uk/bring-pet-to-great-britain/great-britain-pet-health-certificate"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -10,
@@ -3281,7 +3281,7 @@
     "url": "https://www.gov.uk/bring-pet-to-great-britain/rabies-blood-tests"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -3315,7 +3315,7 @@
     "url": "https://www.gov.uk/bring-pet-to-great-britain/travel-routes-pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -3346,7 +3346,7 @@
     "url": "https://www.gov.uk/bring-pet-to-great-britain/which-pet-travel-document"
    },
    "verified": false,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "verificationNote": "Read 2026-12-04: the cited GOV.UK page says a pet from Northern Ireland, the Channel Islands or the Isle of Man 'will not need a pet passport or health certificate to enter Great Britain', but does not state 'it must be microchipped' on that page. Needs a human look: cite the page that says it or drop those words.",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -4167,7 +4167,7 @@
     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4205,7 +4205,7 @@
     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4244,7 +4244,7 @@
     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4275,7 +4275,7 @@
     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": null,
@@ -4310,7 +4310,7 @@
     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -10,
@@ -4347,7 +4347,7 @@
     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4377,7 +4377,7 @@
     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4406,7 +4406,7 @@
     "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4437,7 +4437,7 @@
     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4468,7 +4468,7 @@
     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4502,7 +4502,7 @@
     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 3,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -4537,7 +4537,7 @@
     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4566,7 +4566,7 @@
     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4595,7 +4595,7 @@
     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4625,7 +4625,7 @@
     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4656,7 +4656,7 @@
     "url": "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -7,
@@ -4691,7 +4691,7 @@
     "url": "https://aqcsindia.gov.in/Home/FAQ"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4721,7 +4721,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesBelowAgeMonths": 3,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -4757,7 +4757,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 8,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -4791,7 +4791,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 8,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -4825,7 +4825,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": false,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "verificationNote": "The CFIA answer for dogs aged 3 to 8 months is longer than the one read; only its first requirement is captured.",
    "appliesFromAgeMonths": 3,
    "appliesBelowAgeMonths": 8,
@@ -4863,7 +4863,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 3,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -4897,7 +4897,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": false,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "verificationNote": "The CFIA answer for cats from rabies-free countries was not read; the general cat rule is shown.",
    "appliesFromAgeMonths": 3,
    "effectiveFrom": null,
@@ -4929,7 +4929,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -4966,7 +4966,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 3,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -5144,7 +5144,7 @@
     "url": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -5175,7 +5175,7 @@
     "url": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -5343,7 +5343,7 @@
     "url": "https://dab.hawaii.gov/ai/files/2023/06/Checklist-1-06.13.2023.pdf"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -5382,7 +5382,7 @@
     "url": "https://dab.hawaii.gov/ai/files/2023/06/Checklist-1-06.13.2023.pdf"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -5420,7 +5420,7 @@
     "url": "https://dab.hawaii.gov/ai/aqs/faq-for-five-day-or-less-program/"
    },
    "verified": false,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "verificationNote": "The pass mark is not stated in the text read; 0.5 IU/ml is assumed.",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -5453,7 +5453,7 @@
     "url": "https://dab.hawaii.gov/ai/aqs/aqs-info/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": null,
@@ -5490,7 +5490,7 @@
     "url": "https://dab.hawaii.gov/ai/aqs/faq-for-five-day-or-less-program/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -14,
@@ -5527,7 +5527,7 @@
     "url": "https://dab.hawaii.gov/ai/aqs/aqs-info/"
    },
    "verified": false,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "verificationNote": "Read 2026-12-12: the cited page says all animals need a CVI (health certificate) with the statement 'All animals were inspected and found free of evidence of New World Screwworm infestation', and that if the health certificate cannot be sent 10 days ahead with the other documents 'the original must be given to the inspector upon arrival'. It does not itself say the health certificate must record the tick treatment (it links a 'List of Acceptable Tick Treatments'; for pets from a New World Screwworm-affected state it says the parasiticide's product, dose rate and date must be listed on the CVI). The tick-treatment record is the hi-tick rule's source (the FAQ page). Human look: cite that page for those words or drop them.",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -5558,7 +5558,7 @@
     "url": "https://dab.hawaii.gov/ai/files/2020/05/aqs-checklist-exempt-Rev_5.11.2020.pdf"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -14,
@@ -5594,7 +5594,7 @@
     "url": "https://dab.hawaii.gov/ai/files/2020/05/aqs-checklist-exempt-Rev_5.11.2020.pdf"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -5624,7 +5624,7 @@
     "url": "https://dab.hawaii.gov/ai/aqs/aqs-info/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -5653,7 +5653,7 @@
     "url": "https://dab.hawaii.gov/pi/pq/import-program/animal-guidelines/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -5684,7 +5684,7 @@
     "url": "https://dab.hawaii.gov/ai/aqs/aqs-info/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "breeds": [
     "bengal",
     "savannah",
@@ -5898,7 +5898,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "passportSection": "Marking of animal",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -5937,7 +5937,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "passportSection": "Vaccination against rabies",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -5988,7 +5988,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "passportSection": "Rabies antibody titration test",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -6024,7 +6024,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6059,7 +6059,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6094,7 +6094,7 @@
     "url": "https://food.ec.europa.eu/animals/live-animal-movements/dogs-cats-and-ferrets/bringing-pet-eu-non-eu-country_en"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6125,7 +6125,7 @@
     "url": "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6160,7 +6160,7 @@
     "url": "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6191,7 +6191,7 @@
     "url": "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6223,7 +6223,7 @@
     "url": "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6252,7 +6252,7 @@
     "url": "https://www.blv.admin.ch/en/travelling-with-dogs-cats-and-ferrets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6283,7 +6283,7 @@
     "url": "https://www.daera-ni.gov.uk/articles/travelling-pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6320,7 +6320,7 @@
     "url": "https://www.daera-ni.gov.uk/articles/travelling-pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6354,7 +6354,7 @@
     "url": "https://www.daera-ni.gov.uk/articles/travelling-pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6396,7 +6396,7 @@
     "url": "https://www.daera-ni.gov.uk/articles/travelling-pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "hours",
     "earliest": -120,
@@ -6442,7 +6442,7 @@
     "url": "https://www.daera-ni.gov.uk/articles/travelling-pets"
    },
    "verified": false,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "verificationNote": "DAERA points to the EU's lists for which countries are listed; PawRoute uses the lists on the European Commission page.",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -6475,7 +6475,7 @@
     "url": "https://www.daera-ni.gov.uk/articles/great-britain-northern-ireland-pet-travel-guidance"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6504,7 +6504,7 @@
     "url": "https://www.daera-ni.gov.uk/articles/great-britain-northern-ireland-pet-travel-guidance"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6537,7 +6537,7 @@
     "url": "https://www.daera-ni.gov.uk/articles/travelling-pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6568,7 +6568,7 @@
     "url": "https://www.mattilsynet.no/en/animals/travelling-with-dogs-cats-and-ferrets-from-eu-countries-to-norway"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "passportSection": "Marking of animal",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -6612,7 +6612,7 @@
     "url": "https://www.mattilsynet.no/en/animals/travelling-with-dogs-cats-and-ferrets-from-eu-countries-to-norway"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "passportSection": "Vaccination against rabies",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -6644,7 +6644,7 @@
     "url": "https://www.mattilsynet.no/en/animals/travelling-with-dogs-cats-and-ferrets-from-eu-countries-to-norway"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6676,7 +6676,7 @@
     "url": "https://www.mattilsynet.no/en/animals/travelling-with-dogs-cats-and-ferrets-from-eu-countries-to-norway"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6709,7 +6709,7 @@
     "url": "https://www.mattilsynet.no/en/animals/mandatory-treatment-for-echinococcosis-for-dogs-imported-to-norway"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6740,7 +6740,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": false,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "verificationNote": "The rule is 12 weeks at export; PawRoute checks 3 months at arrival, which is slightly stricter.",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -6771,7 +6771,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6807,7 +6807,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6845,7 +6845,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": false,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "verificationNote": "The pass mark is in the veterinary conditions PDF, which was not read; 0.5 IU/ml is assumed.",
    "effectiveFrom": null,
    "effectiveTo": null
@@ -6877,7 +6877,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -6910,7 +6910,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -90,
@@ -6945,7 +6945,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": null,
@@ -6981,7 +6981,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -7,
@@ -7018,7 +7018,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7047,7 +7047,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "breeds": [
     "pit-bull-terrier",
     "american-staffordshire-terrier",
@@ -7090,7 +7090,7 @@
     "url": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7338,7 +7338,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7369,7 +7369,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7401,7 +7401,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7435,7 +7435,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals/frequently-asked-questions"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7466,7 +7466,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7502,7 +7502,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals/frequently-asked-questions"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7537,7 +7537,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals/frequently-asked-questions"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7572,7 +7572,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals/frequently-asked-questions"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7602,7 +7602,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals/frequently-asked-questions"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": null,
@@ -7638,7 +7638,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals/frequently-asked-questions"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -28,
@@ -7676,7 +7676,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals/frequently-asked-questions"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -10,
@@ -7713,7 +7713,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": null,
@@ -7749,7 +7749,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7780,7 +7780,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7809,7 +7809,7 @@
     "url": "https://www.mast.is/en/import-export/import-of-live-animals"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "breeds": [
     "pit-bull-terrier",
     "american-staffordshire-terrier",
@@ -7855,7 +7855,7 @@
     "url": "https://www.afcd.gov.hk/english/quarantine/qua_ie/qua_ie_ipab/qua_ie_ipab_idc/qua_ie_ipab_idc.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7885,7 +7885,7 @@
     "url": "https://www.afcd.gov.hk/english/quarantine/qua_ie/qua_ie_ipab/qua_ie_ipab_idc/qua_ie_ipab_idc.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7915,7 +7915,7 @@
     "url": "https://www.afcd.gov.hk/english/quarantine/qua_ie/qua_ie_ipab/qua_ie_ipab_idc/qua_ie_ipab_idc.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -7944,7 +7944,7 @@
     "url": "https://www.afcd.gov.hk/english/quarantine/qua_ie/qua_ie_ipab/qua_ie_ipab_idc/qua_ie_ipab_idc.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "breeds": [
     "pit-bull-terrier",
     "japanese-tosa",
@@ -7980,7 +7980,7 @@
     "url": "https://agi.alabama.gov/animalindustries/animal-health/imports-requirements/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -30,
@@ -8018,7 +8018,7 @@
     "url": "https://agi.alabama.gov/animalindustries/animal-health/imports-requirements/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 3,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -8049,7 +8049,7 @@
     "url": "https://www.cdfa.ca.gov/ahfss/Animal_Health/Entry_Requirements.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8078,7 +8078,7 @@
     "url": "https://www.cdfa.ca.gov/ahfss/Animal_Health/Entry_Requirements.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8111,7 +8111,7 @@
     "url": "https://www.fdacs.gov/Consumer-Resources/Animals/Animal-Movement/Dog-and-Cat-Movement-Requirements"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 3,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -8142,7 +8142,7 @@
     "url": "https://www.fdacs.gov/Consumer-Resources/Animals/Animal-Movement/Dog-and-Cat-Movement-Requirements"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8176,7 +8176,7 @@
     "url": "https://www.agr.georgia.gov/bringing-animals-georgia"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8205,7 +8205,7 @@
     "url": "https://www.agr.georgia.gov/bringing-animals-georgia"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8235,7 +8235,7 @@
     "url": "https://agr.illinois.gov/animals/animalhealth/animal-import.html"
    },
    "verified": false,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -30,
@@ -8274,7 +8274,7 @@
     "url": "https://agr.illinois.gov/animals/animalhealth/animal-import.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeDays": 112,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -8306,7 +8306,7 @@
     "url": "https://www.in.gov/boah/species-information/companion-animals-dogs-cats/dogs-cats-and-ferrets-entry-requirements"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -30,
@@ -8345,7 +8345,7 @@
     "url": "https://www.in.gov/boah/species-information/companion-animals-dogs-cats/dogs-cats-and-ferrets-entry-requirements"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 3,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -8447,7 +8447,7 @@
     "url": "https://www.mbah.ms.gov/regulations/chapter-12/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 3,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -8479,7 +8479,7 @@
     "url": "https://www.mbah.ms.gov/regulations/chapter-12/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8513,7 +8513,7 @@
     "url": "https://liv.mt.gov/Animal-Health/Import-Requirements/index"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8544,7 +8544,7 @@
     "url": "https://liv.mt.gov/Animal-Health/Import-Requirements/index"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8640,7 +8640,7 @@
     "url": "https://www.oregon.gov/oda/animal-health-feeds-livestock-id/traveling-with-animals/Pages/import-requirements.aspx"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -30,
@@ -8678,7 +8678,7 @@
     "url": "https://www.oregon.gov/oda/animal-health-feeds-livestock-id/traveling-with-animals/Pages/import-requirements.aspx"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeDays": 112,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -8710,7 +8710,7 @@
     "url": "https://www.clemson.edu/public/lph/ahp/import/canine-feline-ferret.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -30,
@@ -8749,7 +8749,7 @@
     "url": "https://www.clemson.edu/public/lph/ahp/import/canine-feline-ferret.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8782,7 +8782,7 @@
     "url": "https://www.dshs.texas.gov/notifiable-conditions/zoonosis-control/laws/animal-import-export-requirements"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeDays": 84,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -8813,7 +8813,7 @@
     "url": "https://www.dshs.texas.gov/notifiable-conditions/zoonosis-control/laws/animal-import-export-requirements"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8843,7 +8843,7 @@
     "url": "https://www.vdacs.virginia.gov/animals-animal-admissions.shtml"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8877,7 +8877,7 @@
     "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=16-54-170"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeDays": 90,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -8909,7 +8909,7 @@
     "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=16-54-170"
    },
    "verified": true,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "effectiveFrom": null,
    "effectiveTo": null
   },
@@ -8940,7 +8940,7 @@
     "url": "https://datcp.wi.gov/Pages/Programs_Services/PetMovement.aspx"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -30,
@@ -8978,7 +8978,7 @@
     "url": "https://datcp.wi.gov/Pages/Programs_Services/PetMovement.aspx"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 5,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -9013,7 +9013,7 @@
     "url": "https://wlsb.state.wy.us/import-rules/dogs-cats-ferrets/"
    },
    "verified": false,
-   "lastChecked": "2026-12-16",
+   "lastChecked": "2026-12-18",
    "verificationNote": "Read in a browser on 9 December 2026: the pet rabies wording still matches, but the page also has a New World Screwworm section for animals from an infested zone (5-day CVI with a screwworm-free statement and movement certificate). It does not say which zones, or whether pets are included. Needs a human look.",
    "appliesFromAgeDays": 84,
    "effectiveFrom": null,
@@ -9045,7 +9045,7 @@
     "url": "https://www.tn.gov/agriculture/animals/animal-movement-requirements/import-requirements1.html"
    },
    "verified": false,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "window": {
     "unit": "days",
     "earliest": -30,
@@ -9083,7 +9083,7 @@
     "url": "https://www.tn.gov/agriculture/animals/animal-movement-requirements/import-requirements1.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 3,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -9116,7 +9116,7 @@
     "url": "https://www.tn.gov/agriculture/animals/animal-movement-requirements/import-requirements1.html"
    },
    "verified": true,
-   "lastChecked": "2026-12-17",
+   "lastChecked": "2026-12-18",
    "appliesFromAgeMonths": 6,
    "effectiveFrom": null,
    "effectiveTo": null
@@ -9152,7 +9152,7 @@
     "url": "https://aqcsindia.gov.in/Home/FAQ"
    },
    "verified": true,
-   "lastChecked": "2026-12-17"
+   "lastChecked": "2026-12-18"
   },
   {
    "id": "ca-ferret",
@@ -9177,7 +9177,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17"
+   "lastChecked": "2026-12-18"
   },
   {
    "id": "ca-rabbit",
@@ -9205,7 +9205,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17"
+   "lastChecked": "2026-12-18"
   },
   {
    "id": "ca-rodent",
@@ -9230,7 +9230,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17"
+   "lastChecked": "2026-12-18"
   },
   {
    "id": "ca-reptile",
@@ -9256,7 +9256,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17"
+   "lastChecked": "2026-12-18"
   },
   {
    "id": "ca-bird-fish",
@@ -9281,7 +9281,7 @@
     "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
    },
    "verified": true,
-   "lastChecked": "2026-12-17"
+   "lastChecked": "2026-12-18"
   },
   {
    "id": "us-bird",
@@ -9337,7 +9337,7 @@
     "url": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import"
    },
    "verified": false,
-   "lastChecked": "2026-12-16"
+   "lastChecked": "2026-12-18"
   },
   {
    "id": "us-reptile",
@@ -9362,7 +9362,7 @@
     "url": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/reptiles"
    },
    "verified": false,
-   "lastChecked": "2026-12-16"
+   "lastChecked": "2026-12-18"
   },
   {
    "id": "hi-other",
@@ -9393,7 +9393,7 @@
     "url": "https://dab.hawaii.gov/pi/pq/import-program/animal-guidelines/"
    },
    "verified": true,
-   "lastChecked": "2026-12-17"
+   "lastChecked": "2026-12-18"
   },
   {
    "id": "ie-birds-eu",
@@ -9481,7 +9481,7 @@
     "url": "https://www.pettravel.gov.ie/"
    },
    "verified": false,
-   "lastChecked": "2026-12-15"
+   "lastChecked": "2026-12-18"
   }
  ]
 }
